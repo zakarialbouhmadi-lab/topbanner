@@ -1,4 +1,5 @@
 # Top Banner - PrestaShop Module
+![PrestaShop](https://img.shields.io/badge/PrestaShop-8-blue)
 
 ## Overview
 
